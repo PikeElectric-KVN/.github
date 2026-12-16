@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="84" viewBox="0 0 300 84" role="img" aria-labelledby="title desc">
+<title id="title">LinkedIn</title>
+<desc id="desc">https://www.linkedin.com/in/venkat-nishit-kureti/</desc>
+<style>
+@font-face{font-family:JBM;font-weight:700;font-style:normal;src:url(data:font/woff2;base64,d09GMgABAAAAAAPoABAAAAAAB/gAAAOOAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiQbHhxaBmA/U1RBVEwAZBEICoQcgzsLGgABNgIkAzAEIAWEJgcgDAcbZQZRFDEm+5lg0+lbYBFaDqM0AQ9jWctqxLim0Z8MLwR5CeJ7nbbvy/HYkoMMh0DOAXFN2ANSSd1NdLWme0HwdBNFIBMFXAT1hLcPm4Iw1ao8fN7e33YjHEEXYDAKaNhd4IkEYAF19/sfIB/2xOX4f4uuaZ2HGUdz2po21rKAIo8mSE9/7/kDpVHgCQYADWMXtESVCHAAACHshCRxYDrQhWhge931M+RYAKYJ0EDlWEt8ni+ZBFSAHN2vuAJME8GAYVlTVA9yk4ctAWAjrBQRurCUvuqaKepRfQGab8vJPCoABTvTUvzFpg2AwyKI+r/rCbRfhhHY+/451FCvQIQ0IWwU8JEAMRL3GIsYMO6SPeaO8JGiESo8AECAAkhX10BNQH0AFNCAjyQBPlI6AB5qkiDCyTWdzSVSAdXea/5yyQWH7HfAvoSpV0iauANwAAgA6GA7OK/GfXScoKg0EcdABEjIYfV3C9J1Vz+HIYamiyu6MjBcDIsrvZzPRJY9NzqfkmT0FsOii5689Envzsciyx7pzgew9OEw57MODlp8Co78gtF5O9h48mSAGu4zrovFlJGt9O2n99ZFBqNg9IzStY4FNcF5Q/fdLJ67ztJr/Sdv69omjnvPZsyrRaPzZvLf3n3ktKE7ho2Y1qOmvaX6Wqi2fO+iV/PHhVyrbm/xn5DRkO3MbsjI6JPjzOlDir1uTG7B0EpnJbEZqbra0SnjjugRXzQ/P6lkwgLXuvk9vWvCCgfm5S0q9P0ktEy/VX1qWvi5s9PpeLVofZ9Vz9efsJ8O3rTqc58vtMbNHxcVUtPWXNtt6IQB4xYNzMpNT6vP6UvysrgLkZEX4vDLqDisgBXDS77rAtACKk3z0rQIoPIs3ksnzRriXvIvp2k/AF4/OrkXPP7qwe+X2My2GqD9IqwUAMErjqnZgHfVj8CYdUfpy6cDmMje/Bq4B27qALz69cItbM6xrpnqNAoYnDTS7MA1HxJGhPhnFJtrjCbPH2MRR2JcBNnTVjE6CgEHP8aKzTXGHQf9N/KgALpDPplwQmQem+qNzmaykDMdWYvIbELsBhLQyBryaF7pIjEbEri5sbmZ2cAo5xj3dj25pbO15YJuvPv0yxso8Cs6SpWbmzpJ7rkA6HtsUMu9CHLoVIRbuSAWFOFv1WUhJBBbmJgw2YjlQjGmQr6JdujkiOWeJNM6c5Q5QHReCnPVUhsAAA==) format("woff2")}
+text{font-family:JBM,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}
+.x{transform-box:fill-box;transform-origin:50% 50%}
+.ot{transform-origin:50% 0}
+.ol{transform-origin:0 50%}
+@keyframes a0{0%,1%{opacity:0;transform:scale(.2)}3.7%{opacity:1;transform:scale(1.18)}5.5%,86.27%{opacity:1;transform:scale(1)}89.77%,100%{opacity:0;transform:scale(.2)}}.a0{animation:a0 10s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes a1{0%,3%{opacity:0;transform:scale(.2)}5.7%{opacity:1;transform:scale(1.18)}7.5%,88.82%{opacity:1;transform:scale(1)}92.32%,100%{opacity:0;transform:scale(.2)}}.a1{animation:a1 10s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes a2{0%,4%{opacity:0;transform:translateY(8px)}9%,90.09%{opacity:1;transform:translateY(0)}93.59%,100%{opacity:0;transform:translateY(8px)}}.a2{animation:a2 10s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes a3{0%,5.5%{opacity:0;transform:scale(.2)}8.2%{opacity:1;transform:scale(1.18)}10%,92%{opacity:1;transform:scale(1)}95.5%,100%{opacity:0;transform:scale(.2)}}.a3{animation:a3 10s cubic-bezier(.25,.8,.35,1) infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="299" height="83" rx="14" fill="#111827" stroke="#1E3A5F" stroke-width="1"/>
+<rect x="16" y="16" width="52" height="52" rx="10" fill="#172554" class="x a0"/>
+<g class="x a1"><path transform="translate(28 28) scale(1.167)" fill="none" stroke="#22D3EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8 10.5V17M8 7.3v.2M12 17v-6.5M12 13.5c0-1.7 1.2-3 2.8-3s2.7 1.3 2.7 3V17"/></g>
+<text x="86" y="51" font-size="22" font-weight="700" fill="#E2E8F0" class="x a2">LinkedIn</text>
+<g class="x a3"><rect x="263.2" y="30" width="3.6" height="3.6" fill="#22D3EE"/><rect x="267.8" y="30" width="3.6" height="3.6" fill="#22D3EE"/><rect x="272.4" y="30" width="3.6" height="3.6" fill="#22D3EE"/><rect x="267.8" y="34.6" width="3.6" height="3.6" fill="#22D3EE"/><rect x="272.4" y="34.6" width="3.6" height="3.6" fill="#22D3EE"/><rect x="263.2" y="39.2" width="3.6" height="3.6" fill="#22D3EE"/><rect x="272.4" y="39.2" width="3.6" height="3.6" fill="#22D3EE"/><rect x="258.6" y="43.8" width="3.6" height="3.6" fill="#22D3EE"/><rect x="254" y="48.4" width="3.6" height="3.6" fill="#22D3EE"/></g>
+</svg>

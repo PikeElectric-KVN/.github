@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="230" viewBox="0 0 630 230" role="img" aria-labelledby="title desc">
+<title id="title">eaas</title>
+<desc id="desc">Reference Azure EaaS repository containing reusable infrastructure modules. Language: Bicep. Tags: EaaS, Azure, Reusable Modules.</desc>
+<style>
+@font-face{font-family:JBM;font-weight:400;font-style:normal;src:url(data:font/woff2;base64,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) format("woff2")}
+@font-face{font-family:JBM;font-weight:700;font-style:normal;src:url(data:font/woff2;base64,d09GMgABAAAAAAOIABAAAAAABrAAAAMsAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwATBEICoJggk0LDAABNgIkAwwEIAWEJgcgDAcbewXILgdsYxh2hzhJOxQnMZdn40o1DvMf261x8fD/+/v/ufbBuHef90FUZSFRyVGuUP1OPySwBDL+BLWH/1trHzE/cUXE98yGtzuHW2gWGqESPYtFoodC/5c1BoZom2c0Fashi6EWFVG6OjbZ+7CyHuEhpdYA/+SwqzD/4JaaFXD0HiaecfR8WFpa9v3WbwFF3jYKbDSQD3A00ekE5/qZtx6jKHHUo1lEM5mkTzcX6AAkIRRCIBupXsqCRZ2DkK2EHiCQTcaRqjxauo/ACSgEy6EyrU+XVKSz7ALLw3ZspQgbSLSBG/7fsnkAbjMWVfx3T9EZM8dCyq3/LWlyeoexMoTQkjBQKiZKPbQzhFOA3fuJWEqRMFC6QkjRFyCQIOr0FGk9SD+AhAIDpQkMlG4ukLUkyVgEP6oHZLu73Y0uC8AKYbiHPqACGRWOADcASkCSBKOa2ixec3zijDZNnLny2Tk0v2hzTqQcecbp157TiHy2Or12nD1vIs6s4q/pcPrh+hjRPL6bYmvr+M06YnRzkpt8j7XZa5994+dkTT4tOdeT03nWmieRzpt/2DU7xjr7oiPeIz/VJOYPdC9ndx2ZmPFj33ByabbcYB5roU+pHWqh88B9nDilE0Tt5p1q3az9ODSh283uwPCRvANcw7JWYIquFDQfHSxzNeonNZo1fcVHGNyybuGqmpvWav4mz5Q8jBm12fz2VMfI0vau4KCfMxnvS3OdYF8wWZhorK8das4hek2u6OiNjUYAIJBml+dxzP22Pqb/raL4Dj7uO1fh4/fsT3vGpInik1BLIPgfM61XsO5+C1LgmSKtN06nmRMIVK7QcpfadlwhoXGWQpRtPOWbQBjpCpKWp1CYbR9Kk81CZbhmpjYRgxV0GAy1lqfQR4f8HvWVi5WQOEJCG4wQE+Y1wi8sKARr54c5kAhhCZQuSAIi5oDE+AzzI1HCkAQaBQkFOfmmQYsoTbeuzqidg/GgSuP9m07InCXkKx6NgqxaNIMT4p9y4Sm9SEiEnxdGY5eEhSAkvSqeEAybQzGQkgoKw0KSPCS8kDhpmSt90eFLA349UQAh/dCw8gAAAA==) format("woff2")}
+text{font-family:JBM,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}
+.x{transform-box:fill-box;transform-origin:50% 50%}
+.ot{transform-origin:50% 0}
+.ol{transform-origin:0 50%}
+@keyframes a0{0%,0.83%{opacity:0;transform:scale(.2)}3.08%{opacity:1;transform:scale(1.18)}4.58%,87.95%{opacity:1;transform:scale(1)}90.87%,100%{opacity:0;transform:scale(.2)}}.a0{animation:a0 12s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes a1{0%,2.5%{opacity:0;transform:scale(.2)}4.75%{opacity:1;transform:scale(1.18)}6.25%,88.85%{opacity:1;transform:scale(1)}91.76%,100%{opacity:0;transform:scale(.2)}}.a1{animation:a1 12s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes a2{0%,1.67%{opacity:0;transform:scale(.2)}3.92%{opacity:1;transform:scale(1.18)}5.42%,88.4%{opacity:1;transform:scale(1)}91.31%,100%{opacity:0;transform:scale(.2)}}.a2{animation:a2 12s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes a3{0%,3.33%{opacity:0;transform:scale(.2)}5.58%{opacity:1;transform:scale(1.18)}7.08%,89.29%{opacity:1;transform:scale(1)}92.21%,100%{opacity:0;transform:scale(.2)}}.a3{animation:a3 12s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes a4{0%,1.25%{opacity:0;transform:scale(.2)}3.5%{opacity:1;transform:scale(1.18)}5%,88.17%{opacity:1;transform:scale(1)}91.09%,100%{opacity:0;transform:scale(.2)}}.a4{animation:a4 12s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes a5{0%,2.08%{opacity:0;transform:scale(.2)}4.33%{opacity:1;transform:scale(1.18)}5.83%,88.62%{opacity:1;transform:scale(1)}91.54%,100%{opacity:0;transform:scale(.2)}}.a5{animation:a5 12s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes a6{0%,1.67%{opacity:0;transform:translateY(8px)}5.83%,88.4%{opacity:1;transform:translateY(0)}91.31%,100%{opacity:0;transform:translateY(8px)}}.a6{animation:a6 12s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes a7{0%,2.5%{opacity:0;transform:translateY(8px)}6.67%,88.85%{opacity:1;transform:translateY(0)}91.76%,100%{opacity:0;transform:translateY(8px)}}.a7{animation:a7 12s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes a8{0%,4.17%{opacity:0;transform:translateY(8px)}8.33%,89.74%{opacity:1;transform:translateY(0)}92.66%,100%{opacity:0;transform:translateY(8px)}}.a8{animation:a8 12s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes a9{0%,5%{opacity:0;transform:translateY(8px)}9.17%,90.19%{opacity:1;transform:translateY(0)}93.11%,100%{opacity:0;transform:translateY(8px)}}.a9{animation:a9 12s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes aa{0%,7.5%{opacity:0;transform:scale(.2)}9.75%{opacity:1;transform:scale(1.18)}11.25%,91.54%{opacity:1;transform:scale(1)}94.46%,100%{opacity:0;transform:scale(.2)}}.aa{animation:aa 12s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes ab{0%,8.75%{opacity:0;transform:scale(.2)}11%{opacity:1;transform:scale(1.18)}12.5%,92.21%{opacity:1;transform:scale(1)}95.13%,100%{opacity:0;transform:scale(.2)}}.ab{animation:ab 12s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes ac{0%,9.58%{opacity:0;transform:scale(.2)}11.83%{opacity:1;transform:scale(1.18)}13.33%,92.66%{opacity:1;transform:scale(1)}95.58%,100%{opacity:0;transform:scale(.2)}}.ac{animation:ac 12s cubic-bezier(.25,.8,.35,1) infinite}
+@keyframes ad{0%,10.83%{opacity:0;transform:scale(.2)}13.08%{opacity:1;transform:scale(1.18)}14.58%,93.33%{opacity:1;transform:scale(1)}96.25%,100%{opacity:0;transform:scale(.2)}}.ad{animation:ad 12s cubic-bezier(.25,.8,.35,1) infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="629" height="229" rx="14" fill="#F0F7FF" stroke="#C7DDF5" stroke-width="1"/>
+<rect x="553" y="28" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="553" y="28" width="7.5" height="7.5" rx="1.5" fill="#0E71AB" class="x a0"/>
+<rect x="589" y="28" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="589" y="28" width="7.5" height="7.5" rx="1.5" fill="#0E71AB" class="x a1"/>
+<rect x="553" y="37" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="589" y="37" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="553" y="46" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="553" y="46" width="7.5" height="7.5" rx="1.5" fill="#0E71AB" class="x a2"/>
+<rect x="589" y="46" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="589" y="46" width="7.5" height="7.5" rx="1.5" fill="#0E71AB" class="x a3"/>
+<rect x="553" y="55" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="589" y="55" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="553" y="64" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="589" y="64" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="562" y="28" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="562" y="28" width="7.5" height="7.5" rx="1.5" fill="#0E71AB" class="x a4"/>
+<rect x="580" y="28" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="580" y="28" width="7.5" height="7.5" rx="1.5" fill="#0E71AB" class="x a5"/>
+<rect x="562" y="37" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="580" y="37" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="562" y="46" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="580" y="46" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="562" y="55" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="562" y="55" width="7.5" height="7.5" rx="1.5" fill="#0E71AB" class="x a1"/>
+<rect x="580" y="55" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="580" y="55" width="7.5" height="7.5" rx="1.5" fill="#0E71AB" class="x a3"/>
+<rect x="562" y="64" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="580" y="64" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="571" y="28" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="571" y="37" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="571" y="46" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="571" y="46" width="7.5" height="7.5" rx="1.5" fill="#0E71AB" class="x a1"/>
+<rect x="571" y="55" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<rect x="571" y="64" width="7.5" height="7.5" rx="1.5" fill="#E0F2FE"/>
+<text x="32" y="42" font-size="14" fill="#52677F" class="x a6">PikeElectric-KVN /</text>
+<text x="32" y="74" font-size="26" font-weight="700" fill="#136194" class="x a7">eaas</text>
+<text x="32" y="114" font-size="16" fill="#0B1120" class="x a8">Reference Azure EaaS repository containing reusable</text>
+<text x="32" y="138" font-size="16" fill="#0B1120" class="x a9">infrastructure modules.</text>
+<g class="x aa"><rect x="32" y="186" width="14" height="14" rx="3" fill="#519aba"/><text x="54" y="198" font-size="14" fill="#52677F">Bicep</text></g>
+<g class="x ab"><rect x="118" y="180" width="51.2" height="26" rx="6" fill="#E0F2FE" stroke="#C7DDF5" stroke-width="1"/><text x="143.6" y="198" font-size="13" fill="#136194" text-anchor="middle">EaaS</text></g>
+<g class="x ac"><rect x="179.2" y="180" width="59" height="26" rx="6" fill="#E0F2FE" stroke="#C7DDF5" stroke-width="1"/><text x="208.7" y="198" font-size="13" fill="#136194" text-anchor="middle">Azure</text></g>
+<g class="x ad"><rect x="248.2" y="180" width="144.8" height="26" rx="6" fill="#E0F2FE" stroke="#C7DDF5" stroke-width="1"/><text x="320.6" y="198" font-size="13" fill="#136194" text-anchor="middle">Reusable Modules</text></g>
+</svg>

@@ -1,0 +1,128 @@
+{
+  "name": "PIKE",
+  "role": "Cloud Engineer specializing in Azure Infrastructure, Infrastructure as Code (IaC), and DevOps Automation.",
+  "location": "Chennai, India",
+
+  "github": {
+    "username": "Kureti-Venkat-Nishit-Pvt",
+    "organization": "PikeElectric-KVN",
+    "organizationUrl": "https://github.com/PikeElectric-KVN"
+  },
+
+  "photo": {
+    "file": "avatar.png",
+    "grid": 40,
+    "crop": { "left": 0.165, "top": 0.08, "width": 0.67, "height": 0.535 }
+  },
+
+  "about": [
+    {
+      "message": "Building reusable Azure Bicep modules and GitHub Actions automation for the PIKE Infrastructure EaaS platform.",
+      "date": "now"
+    },
+    {
+      "message": "Learning Azure networking, cloud platform engineering, Infrastructure as Code, and secure CI/CD practices.",
+      "date": "ongoing"
+    },
+    {
+      "message": "Developed configuration-driven Azure infrastructure deployments using Bicep, GitHub Actions, OIDC authentication, validation workflows, and deployment inventory reporting.",
+      "date": "earlier"
+    },
+    {
+      "message": "Started my cloud engineering foundation in 2024 and earned Microsoft Azure Administrator (AZ-104) certification.",
+      "date": "2024"
+    }
+  ],
+
+  "stack": [
+    { "name": "Microsoft Azure", "icon": "azure" },
+    { "name": "Azure Bicep", "icon": "bicep" },
+    { "name": "Terraform", "icon": "terraform" },
+    { "name": "GitHub Actions", "icon": "githubactions" },
+    { "name": "Azure DevOps", "icon": "azuredevops" },
+    { "name": "Azure CLI", "icon": "azurecli" },
+    { "name": "PowerShell", "icon": "powershell" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Kubernetes", "icon": "kubernetes" },
+    { "name": "Helm", "icon": "helm" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "YAML", "icon": "yaml" },
+    { "name": "Microsoft Entra ID", "icon": "entraid" },
+    { "name": "Azure Monitor", "icon": "azuremonitor" }
+  ],
+
+  "projects": [
+    {
+      "name": "pike-infra-eaas",
+      "url": "https://github.com/PikeElectric-KVN/pike-infra-eaas",
+      "description": "Azure Environment-as-a-Service platform built using reusable infrastructure modules.",
+      "language": "Bicep",
+      "tags": ["Azure", "Bicep", "CI/CD"]
+    },
+    {
+      "name": "Pike-Platform",
+      "url": "https://github.com/PikeElectric-KVN/Pike-Platform",
+      "description": "Cloud platform engineering with reusable modules, policy-as-code, and self-service golden paths.",
+      "language": "Bicep",
+      "tags": ["Platform Engineering", "AVM", "IaC"]
+    },
+    {
+      "name": "pikehex-cloud-migration",
+      "url": "https://github.com/PikeElectric-KVN/pikehex-cloud-migration",
+      "description": "Bicep-based infrastructure repository for cloud migration.",
+      "language": "Bicep",
+      "tags": ["Cloud Migration", "Azure", "Bicep"]
+    },
+    {
+      "name": "eaas",
+      "url": "https://github.com/PikeElectric-KVN/eaas",
+      "description": "Reference Azure EaaS repository containing reusable infrastructure modules.",
+      "language": "Bicep",
+      "tags": ["EaaS", "Azure", "Reusable Modules"]
+    }
+  ],
+
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/k._.venkat._.nishit/", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/PikeElectric-KVN", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/venkat-nishit-kureti/", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:kureti.venkat.nishit@gmail.com", "icon": "email" }
+  ],
+
+  "theme": {
+    "name": "Midnight Azure",
+    "light": {
+      "card": "#F0F7FF",
+      "border": "#C7DDF5",
+      "text": "#0B1120",
+      "secondaryText": "#52677F",
+      "squares": ["#E0F2FE", "#BAE6FD", "#7DD3FC", "#0EA5E9", "#0284C7"]
+    },
+    "dark": {
+      "card": "#111827",
+      "border": "#1E3A5F",
+      "text": "#E2E8F0",
+      "secondaryText": "#94A3B8",
+      "squares": ["#172554", "#1E40AF", "#0369A1", "#0EA5E9", "#22D3EE"]
+    }
+  },
+
+  "animation": {
+    "cycleSeconds": {
+      "default": 12,
+      "header": 13,
+      "streak": 13,
+      "stats": 11,
+      "languages": 11,
+      "links": 10,
+      "footer": 13
+    }
+  },
+
+  "readme": {
+    "path": "profile/README.md",
+    "imageBase": "https://raw.githubusercontent.com/PikeElectric-KVN/.github/main/profile/cards"
+  }
+}
