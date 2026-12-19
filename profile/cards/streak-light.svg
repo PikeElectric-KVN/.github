@@ -427,6 +427,7 @@ text{font-family:JBM,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-
 <rect x="912" y="156" width="12.5" height="12.5" rx="2.5" fill="#E0F2FE"/>
 <rect x="912" y="172" width="12.5" height="12.5" rx="2.5" fill="#E0F2FE"/>
 <rect x="912" y="188" width="12.5" height="12.5" rx="2.5" fill="#E0F2FE"/>
+<rect x="912" y="204" width="12.5" height="12.5" rx="2.5" fill="#E0F2FE"/>
 <text x="80" y="248" font-size="13" fill="#52677F" class="x aj">0 contributions in the last year</text>
 <g class="x ak"><text x="838.5" y="248" font-size="13" fill="#52677F" text-anchor="end">Less</text><rect x="848" y="237" width="12.5" height="12.5" rx="2.5" fill="#E0F2FE"/><rect x="864" y="237" width="12.5" height="12.5" rx="2.5" fill="#BAE6FD"/><rect x="880" y="237" width="12.5" height="12.5" rx="2.5" fill="#7DD3FC"/><rect x="896" y="237" width="12.5" height="12.5" rx="2.5" fill="#0EA5E9"/><rect x="912" y="237" width="12.5" height="12.5" rx="2.5" fill="#0284C7"/><text x="932.5" y="248" font-size="13" fill="#52677F">More</text><rect x="704.5" y="237" width="12.5" height="12.5" rx="2.5" fill="#154C76"/><text x="725" y="248" font-size="13" fill="#52677F">streak</text></g>
 <rect x="984.5" y="70" width="3" height="3" fill="#C7DDF5"/>
